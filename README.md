@@ -6,15 +6,10 @@
 
 **题目 ID：** L-goldbach-kc-deviation-multiples-asymptotic-v2
 
-**要证明的内容：** 固定一个偶数 $M\ge2$，考察 $K\le k<2K$ 内的整数 $k$。令 $R(n)$ 为所有满足 $p+q=n$ 的素数对按 $(\log p)(\log q)$ 加权求和，令 $n\mathfrak{S}(n)$ 为 Goldbach 公式的主项。要证明：对于任意 $0<\gamma<1/2$ 和 $\delta>0$，存在 $c>0$ 和 $\lambda_0\ge 2^{10}$，使得当 $K\ge2$ 且 $\log K\ge \max\{\lambda_0,(\log\log(3KM))^{2+\delta}\}$ 时，
+**要证明的内容：** 固定一个偶数 $M\ge2$，考察 $K\le k<2K$ 内的整数 $k$。令 $R(n)$ 为所有满足 $p+q=n$ 的素数对按 $(\log p)(\log q)$ 加权求和，令 $n\mathfrak{S}(n)$ 为 Goldbach 公式的主项。要证明：对于任意 $0<\gamma<1/2$ 和 $\delta>0$，存在 $c>0$ 和 $\lambda_0\ge 2^{10}$，使得当 $K\ge2$ 且 $\log K\ge \max\{\lambda_0,(\log\log(3KM))^{2+\delta}\}$ 时，令 $E(M,K)$ 为其中满足 $\lvert R(kM)-kM\mathfrak{S}(kM)\rvert > kM e^{-(\log K)^\gamma}$ 的整数 $k$ 的个数。则有：
 
 ```math
-\operatorname{card}\left\lbrace
-  k \in [K,2K) \,\middle|\,
-  \left|R(kM)-kM\mathfrak{S}(kM)\right| > kM e^{-(\log K)^{\gamma}}
-\right\rbrace
-<
-\sqrt{K}\,e^{-c\sqrt{K}\,\log\log(3KM)}.
+E(M,K) < \sqrt{K}\,e^{-c\sqrt{K}\log\log(3KM)}.
 ```
 
 也就是说，沿着 $M$ 的倍数，实际加权和与预测主项相差超过给定阈值的情形很少。
