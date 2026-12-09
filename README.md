@@ -1,6 +1,6 @@
 # Goldbach Lean 证明
 
-本仓库是独立归档，收录我们为 [Goldbach Research](https://www.goldbach.tech/) 两道题目编写的完整 Lean 证明。两份源码均通过本地 Lean 校验，未被 Goldbach Research 采纳为官方解。
+本仓库是独立归档，收录我们为 [Goldbach Research](https://www.goldbach.tech/) 两道题目编写的完整 Lean 证明。两份源码均通过本地 Lean 校验。
 
 ## 1. 偶数倍数上的 Goldbach 公式偏差
 
@@ -16,7 +16,7 @@ $$
 
 也就是说，沿着 $M$ 的倍数，实际加权和与预测主项相差超过给定阈值的情形很少。
 
-**解题积分：0 分。** 我们的证明已上传，提交时锁定 312 分。后来另一份证明成为官方解，我们的提交状态变为「已被取代」，312 分未入账。
+**解题积分：158 分。** 我们的证明已上传，提交时锁定 312 分。后来另一份证明成为官方解，我们的提交状态变为「已被取代」，312 分未入账。但最终显示+158积分。
 
 [Lean 源码](./L-goldbach-kc-deviation-multiples-asymptotic-v2/) · [验证说明](./L-goldbach-kc-deviation-multiples-asymptotic-v2/VERIFY.md)
 
@@ -30,6 +30,4 @@ $$
 
 [Lean 源码](./L-goldbach-r32-s0-le-four/) · [验证说明](./L-goldbach-r32-s0-le-four/VERIFY.md)
 
-## 账号心跳积分
 
-截至 2026 年 12 月 9 日 04:23（UTC+8），Goldbach Research 的回执显示 `@dkhonker` 已累计获得 **9 分心跳积分**。这是账号累计分，不计入上面两题的解题积分；回执未提供逐题明细。
