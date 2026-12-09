@@ -1,0 +1,6 @@
+import TuplePrefix155575123968
+import WideTupleM017
+namespace R32S0Four.Dense
+theorem paired_at_tuple_164383162368 : BinaryOrPrevious 164383162368 := WideTupleM017.step paired_at_tuple_155575123968
+#print axioms paired_at_tuple_164383162368
+end R32S0Four.Dense

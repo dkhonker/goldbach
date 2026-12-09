@@ -1,0 +1,7 @@
+Public proof checkout observed git commit: 66883d2481f350526dd9d91c2d308a581a96ee42
+Lean: leanprover/lean4:v4.36.0
+Mathlib git commit: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Pinned lean/lake-manifest.json SHA256: 417bd1396920d57f7b887c0716a110ab4cab2e66302f5f5537136009168628d0
+Official GRH library entry: lean/Migrated/lsernau/grh-lean/grh_show_term/src/Main.lean
+Official GRH Main.lean SHA256: 40da180aea415129d3f2c2f374c6ba4606be91a199871efc84a1d19a67a17c6d
+The platform lakefile configures the GRH library so proofs may import Main. Local source use is not a public submission or acceptance. Source, not a precompiled foreign export, is the dependency boundary for this archive.

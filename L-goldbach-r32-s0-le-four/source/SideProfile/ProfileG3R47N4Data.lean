@@ -1,0 +1,3 @@
+module
+
+public import SideProfile.ProfileG3R47N4DataPiece02

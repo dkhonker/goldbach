@@ -1,0 +1,99 @@
+module
+
+import all Init.Data.Array.Basic
+public import SideLow.ProfileG0R28N12BatchPiece07
+
+@[expose] public section
+
+open ScaledGrid
+open ScaledGrid ExpLookup
+open ScaledGrid GoldbachEnergy
+namespace ProfileG0R28N12
+set_option maxHeartbeats 0
+set_option maxRecDepth 65536
+theorem scalar28 : (profilePriceExpr 1 false).real (fun i => val (v28 i)) ≤ 0.315 :=
+  direct_upper expOK atanOK checked28 184 (by decide +kernel) _ ProfileTape1positive.formula cap28
+theorem row28 : profilePrice (val (v28 0)) (val (v28 1)) (val (v28 2)) (val (v28 3)) 100000000 1 (val (v28 5)) (val (v28 6)) (val (v28 7)) (val (v28 8)) ≤ 0.315 := by
+  have h := scalar28
+  rw [profilePriceExpr_real _ 1 100000000 _] at h
+  · exact h
+  all_goals norm_num [v28,args28,val,scale]
+theorem scalar29 : (profilePriceExpr 1 false).real (fun i => val (v29 i)) ≤ 0.315 :=
+  direct_upper expOK atanOK checked29 184 (by decide +kernel) _ ProfileTape1positive.formula cap29
+theorem row29 : profilePrice (val (v29 0)) (val (v29 1)) (val (v29 2)) (val (v29 3)) 100000000 1 (val (v29 5)) (val (v29 6)) (val (v29 7)) (val (v29 8)) ≤ 0.315 := by
+  have h := scalar29
+  rw [profilePriceExpr_real _ 1 100000000 _] at h
+  · exact h
+  all_goals norm_num [v29,args29,val,scale]
+theorem scalar30 : (profilePriceExpr 1 false).real (fun i => val (v30 i)) ≤ 0.315 :=
+  direct_upper expOK atanOK checked30 184 (by decide +kernel) _ ProfileTape1positive.formula cap30
+theorem row30 : profilePrice (val (v30 0)) (val (v30 1)) (val (v30 2)) (val (v30 3)) 100000000 1 (val (v30 5)) (val (v30 6)) (val (v30 7)) (val (v30 8)) ≤ 0.315 := by
+  have h := scalar30
+  rw [profilePriceExpr_real _ 1 100000000 _] at h
+  · exact h
+  all_goals norm_num [v30,args30,val,scale]
+theorem scalar31 : (profilePriceExpr 1 false).real (fun i => val (v31 i)) ≤ 0.315 :=
+  direct_upper expOK atanOK checked31 184 (by decide +kernel) _ ProfileTape1positive.formula cap31
+theorem row31 : profilePrice (val (v31 0)) (val (v31 1)) (val (v31 2)) (val (v31 3)) 100000000 1 (val (v31 5)) (val (v31 6)) (val (v31 7)) (val (v31 8)) ≤ 0.315 := by
+  have h := scalar31
+  rw [profilePriceExpr_real _ 1 100000000 _] at h
+  · exact h
+  all_goals norm_num [v31,args31,val,scale]
+theorem scalar32 : (profilePriceExpr 1 false).real (fun i => val (v32 i)) ≤ 0.315 :=
+  direct_upper expOK atanOK checked32 184 (by decide +kernel) _ ProfileTape1positive.formula cap32
+theorem row32 : profilePrice (val (v32 0)) (val (v32 1)) (val (v32 2)) (val (v32 3)) 100000000 1 (val (v32 5)) (val (v32 6)) (val (v32 7)) (val (v32 8)) ≤ 0.315 := by
+  have h := scalar32
+  rw [profilePriceExpr_real _ 1 100000000 _] at h
+  · exact h
+  all_goals norm_num [v32,args32,val,scale]
+theorem scalar33 : (profilePriceExpr 1 false).real (fun i => val (v33 i)) ≤ 0.315 :=
+  direct_upper expOK atanOK checked33 184 (by decide +kernel) _ ProfileTape1positive.formula cap33
+theorem row33 : profilePrice (val (v33 0)) (val (v33 1)) (val (v33 2)) (val (v33 3)) 100000000 1 (val (v33 5)) (val (v33 6)) (val (v33 7)) (val (v33 8)) ≤ 0.315 := by
+  have h := scalar33
+  rw [profilePriceExpr_real _ 1 100000000 _] at h
+  · exact h
+  all_goals norm_num [v33,args33,val,scale]
+theorem scalar34 : (profilePriceExpr 1 false).real (fun i => val (v34 i)) ≤ 0.315 :=
+  direct_upper expOK atanOK checked34 184 (by decide +kernel) _ ProfileTape1positive.formula cap34
+theorem row34 : profilePrice (val (v34 0)) (val (v34 1)) (val (v34 2)) (val (v34 3)) 100000000 1 (val (v34 5)) (val (v34 6)) (val (v34 7)) (val (v34 8)) ≤ 0.315 := by
+  have h := scalar34
+  rw [profilePriceExpr_real _ 1 100000000 _] at h
+  · exact h
+  all_goals norm_num [v34,args34,val,scale]
+theorem scalar35 : (profilePriceExpr 1 false).real (fun i => val (v35 i)) ≤ 0.315 :=
+  direct_upper expOK atanOK checked35 184 (by decide +kernel) _ ProfileTape1positive.formula cap35
+theorem row35 : profilePrice (val (v35 0)) (val (v35 1)) (val (v35 2)) (val (v35 3)) 100000000 1 (val (v35 5)) (val (v35 6)) (val (v35 7)) (val (v35 8)) ≤ 0.315 := by
+  have h := scalar35
+  rw [profilePriceExpr_real _ 1 100000000 _] at h
+  · exact h
+  all_goals norm_num [v35,args35,val,scale]
+theorem scalar36 : (profilePriceExpr 1 false).real (fun i => val (v36 i)) ≤ 0.315 :=
+  direct_upper expOK atanOK checked36 184 (by decide +kernel) _ ProfileTape1positive.formula cap36
+theorem row36 : profilePrice (val (v36 0)) (val (v36 1)) (val (v36 2)) (val (v36 3)) 100000000 1 (val (v36 5)) (val (v36 6)) (val (v36 7)) (val (v36 8)) ≤ 0.315 := by
+  have h := scalar36
+  rw [profilePriceExpr_real _ 1 100000000 _] at h
+  · exact h
+  all_goals norm_num [v36,args36,val,scale]
+theorem scalar37 : (profilePriceExpr 1 false).real (fun i => val (v37 i)) ≤ 0.315 :=
+  direct_upper expOK atanOK checked37 184 (by decide +kernel) _ ProfileTape1positive.formula cap37
+theorem row37 : profilePrice (val (v37 0)) (val (v37 1)) (val (v37 2)) (val (v37 3)) 100000000 1 (val (v37 5)) (val (v37 6)) (val (v37 7)) (val (v37 8)) ≤ 0.315 := by
+  have h := scalar37
+  rw [profilePriceExpr_real _ 1 100000000 _] at h
+  · exact h
+  all_goals norm_num [v37,args37,val,scale]
+theorem scalar38 : (profilePriceExpr 1 false).real (fun i => val (v38 i)) ≤ 0.315 :=
+  direct_upper expOK atanOK checked38 184 (by decide +kernel) _ ProfileTape1positive.formula cap38
+theorem row38 : profilePrice (val (v38 0)) (val (v38 1)) (val (v38 2)) (val (v38 3)) 100000000 1 (val (v38 5)) (val (v38 6)) (val (v38 7)) (val (v38 8)) ≤ 0.315 := by
+  have h := scalar38
+  rw [profilePriceExpr_real _ 1 100000000 _] at h
+  · exact h
+  all_goals norm_num [v38,args38,val,scale]
+theorem scalar39 : (profilePriceExpr 1 false).real (fun i => val (v39 i)) ≤ 0.315 :=
+  direct_upper expOK atanOK checked39 184 (by decide +kernel) _ ProfileTape1positive.formula cap39
+theorem row39 : profilePrice (val (v39 0)) (val (v39 1)) (val (v39 2)) (val (v39 3)) 100000000 1 (val (v39 5)) (val (v39 6)) (val (v39 7)) (val (v39 8)) ≤ 0.315 := by
+  have h := scalar39
+  rw [profilePriceExpr_real _ 1 100000000 _] at h
+  · exact h
+  all_goals norm_num [v39,args39,val,scale]
+#print axioms row28
+end ProfileG0R28N12

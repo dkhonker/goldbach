@@ -1,0 +1,31 @@
+import TupleSharedCover
+import DenseShared23
+import DenseTopRadical
+namespace R32S0Four.Dense.WideTupleM004L01
+set_option maxRecDepth 4096
+set_option maxHeartbeats 1500000
+private def v8 := unpack 8388608 57 0x7fca77f7329debb94bd0ff8f652a4e70f49c7410f78640ee3479dc5057a1dd173978fe14e2abfa7157e4e22ee460dc3a52b01edf599ab6a357c5033e29f2b0f1adab225de4c302bd844db4fe2081f3944ba013573e530df74e99551b30b9355c6718b5a54568bf5aa792653d692a46c712e48d24b53b4805d88996d504d631c1e682b4a065004e88cba010616e1f30ee3b5cd4741fb0797d00dddc015a94825c6e0205b3
+theorem row8 (j : Fin 5) : ∀ i<8388608, Two ((41204842498+2*8388608*105*j.val)+2*i) ∨ Two ((41204842498+2*8388608*105*j.val)+2*i-2) :=
+  common_shift_packet (A:=41204842498) (W:=8388608) (d:=105) (K:=5) v8 DenseShared23.sound TopRadical.sound (by decide +kernel) (by decide +kernel) j
+private def v9 := unpack 8388608 59 0x1d614fb8b61fed0791d49149a610773321362d1d1c5918973917ad80ceda7a67b2652f4d7f769aa1a526bada423573a553a45b4b4897fe8959630f67421eac640f16981ba5f01eeb1efbdbbda14473fec6de1c0994b12b015715f2d5eb95221678e02a7b0e4f0d7a9d476d2dc812433f9451c60807500eb3759b5843369d306166e0ba39314ab122796cc4c94cc74e800d72440fe81e1d262c1fea783825b05b5e2077fb407a35802b1f
+theorem row9 (j : Fin 5) : ∀ i<8388608, Two ((41221619714+2*8388608*105*j.val)+2*i) ∨ Two ((41221619714+2*8388608*105*j.val)+2*i-2) :=
+  common_shift_packet (A:=41221619714) (W:=8388608) (d:=105) (K:=5) v9 DenseShared23.sound TopRadical.sound (by decide +kernel) (by decide +kernel) j
+private def v10 := unpack 8388608 59 0x1f5be7fe5d0df6d24bed6053b4cd0365a646becc7d317c5a415a331fbe65b681ca737b90806b11cf361b43abe58f77c58bed367a564b83a6c1cd4424b2870c54fb39d9e108f3a809e5e182c6fdc28def5b0d900e0f7aa40cc607c65dced6795ce805380dd06ce828cf1e957dc6eacf76253c6fea7877542223255e09410116807b98f13ac9bb2a9373fd8542dd0846770fc1e51c4e282f8ba040dbb87f68e0dc78013876024eab805e49
+theorem row10 (j : Fin 5) : ∀ i<8388608, Two ((41238396930+2*8388608*105*j.val)+2*i) ∨ Two ((41238396930+2*8388608*105*j.val)+2*i-2) :=
+  common_shift_packet (A:=41238396930) (W:=8388608) (d:=105) (K:=5) v10 DenseShared23.sound TopRadical.sound (by decide +kernel) (by decide +kernel) j
+private def v11 := unpack 8388608 59 0x1f658f7e9d337caea7f8d351f00843d3b96f21c44de8925b44b573690266c8cdcd6e078bdff30dc00dffc6dbab6196e7632d7c44d50299a91c3b232bbe1fcf543c11c78ad88f06de1d1fb0398d78713f28d57939a1c8d2ec47d5c9d56ad485d533e326ab6a491ee290394915206205df13ad2b273920cdf0449b5ef9361caa6b7bd0d52a51a622132a35464aa70b861f15e0052b7e0a4d79fc7d58d8e522a1b93082eef344cd92897824
+theorem row11 (j : Fin 5) : ∀ i<8388608, Two ((41255174146+2*8388608*105*j.val)+2*i) ∨ Two ((41255174146+2*8388608*105*j.val)+2*i-2) :=
+  common_shift_packet (A:=41255174146) (W:=8388608) (d:=105) (K:=5) v11 DenseShared23.sound TopRadical.sound (by decide +kernel) (by decide +kernel) j
+private def v12 := unpack 8388608 60 0xfb7707df15c7a399b6fcbe7da41f1ae519757f04e8f7b4cec7f19cfadf39a3b658dd8c5f8e78b28d70da87e05dc9be9c5d57ca2aab1274bc4079143691f6432257d53f4c4c7a448af2c161e4c45bbd14777549eebbf31570a72a891054919ea87fb94868f28b4dc50a7e4981f692ecaba4113743d7b270622cd8a76991edd2d7df84b5c008f21410695c1f56d02e19044b1a587c4570eb4801adb24293e9033b4c05a372099f481018001b3ab
+theorem row12 (j : Fin 5) : ∀ i<8388608, Two ((41271951362+2*8388608*105*j.val)+2*i) ∨ Two ((41271951362+2*8388608*105*j.val)+2*i-2) :=
+  common_shift_packet (A:=41271951362) (W:=8388608) (d:=105) (K:=5) v12 DenseShared23.sound TopRadical.sound (by decide +kernel) (by decide +kernel) j
+private def v13 := unpack 8388608 59 0x1faa6b3e62f8fb0905e89c7dc98d8b862fd6f5623d9e11fb2b01b12a35e0b353bd86a571d4bed0fb9d8cfb5b081df54f64aa062253e1f9a075732f3b8e5784fca0b048e6f1f0d3c8e06b2b3ee0847d3528f8d97dd6dd13679666a1e5ad0795598b3631dede62dba4c583957335a2c80ac5837c8afea0525c7e248de3469dd48a3f8108e349f19b431c9b85d53c0b924515aa9623362c4252b47acf50eabad105ade1efe201cece037fe7
+theorem row13 (j : Fin 5) : ∀ i<8388608, Two ((41288728578+2*8388608*105*j.val)+2*i) ∨ Two ((41288728578+2*8388608*105*j.val)+2*i-2) :=
+  common_shift_packet (A:=41288728578) (W:=8388608) (d:=105) (K:=5) v13 DenseShared23.sound TopRadical.sound (by decide +kernel) (by decide +kernel) j
+private def v14 := unpack 8388608 60 0xfe2873ec6b9bc9603f40e27e6666dcb731b8ef3bf1cfb0db5185b23d1f627f1eb1835ce3f419ba64b27204e24520be686d75859adedd0d96799aef47157fbaeac8a7d140d79f4d113c71066fd10cb6df896a0712ccbc63019fc31a1276f1eaeb1d4dd5438ba4a9a71fdd8db1eb960bc9abc2b84b76b892049d1451da047213f0f8472dd1cda87d1969cf2fd8a252670492a488f52fc1dad443a6d4c6e4350d9c751488901226681a29b015693
+theorem row14 (j : Fin 5) : ∀ i<8388608, Two ((41305505794+2*8388608*105*j.val)+2*i) ∨ Two ((41305505794+2*8388608*105*j.val)+2*i-2) :=
+  common_shift_packet (A:=41305505794) (W:=8388608) (d:=105) (K:=5) v14 DenseShared23.sound TopRadical.sound (by decide +kernel) (by decide +kernel) j
+private def v15 := unpack 8388608 57 0x7e1d04f823b5efe547c3b11f7fc5de27c9fc238eb548616a111dd0fe919af546f43e159b17cb1f8e36391a2b83be55f2b9a159013fa22e74acccc26e09728db2079220cb25be8bfc703bc6df35cdad3ecaff060598134a180e142a8626ef5845771a8889790c352a07ef740d496795aaceaf6a1d4ce6378ee06beb78d26ae18ff6f2d722e2f46ec551898a5fc8108360175a90211b283d5ae05e15e0aa9e40b3ec015423
+theorem row15 (j : Fin 5) : ∀ i<8388608, Two ((41322283010+2*8388608*105*j.val)+2*i) ∨ Two ((41322283010+2*8388608*105*j.val)+2*i-2) :=
+  common_shift_packet (A:=41322283010) (W:=8388608) (d:=105) (K:=5) v15 DenseShared23.sound TopRadical.sound (by decide +kernel) (by decide +kernel) j
+end R32S0Four.Dense.WideTupleM004L01

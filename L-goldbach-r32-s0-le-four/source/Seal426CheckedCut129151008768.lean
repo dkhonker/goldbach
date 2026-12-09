@@ -1,0 +1,5 @@
+import TuplePrefix129151008768
+import SingleRemainingInput
+namespace R32S0Four
+theorem checked_cut_for_426_129151008768 : PairedFiniteCut 129151008768 := Dense.paired_at_tuple_129151008768
+end R32S0Four

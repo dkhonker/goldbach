@@ -1,0 +1,2 @@
+import LocalFrozenVia426
+#print axioms R32S0Four.local_frozen_r32_s0_le_four_via426
